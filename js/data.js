@@ -335,7 +335,7 @@ const PLAYOFF_LIVE_DATA_2026 = {
       "finished": false,
       "started": false,
       "reason": "",
-      "utcTime": "2026-11-29T13:30:00Z"
+      "utcTime": "2026-11-29T13:30:00.000Z"
     }
   ],
   "obosMatches": [
@@ -398,22 +398,22 @@ const PLAYOFF_LIVE_DATA_2026 = {
       "homeTeam": {
         "id": "161378",
         "name": "Bjarg",
-        "score": 0
+        "score": 1
       },
       "awayTeam": {
         "id": "8616",
         "name": "Sogndal",
-        "score": 0
+        "score": 2
       },
-      "score": null,
-      "finished": false,
-      "started": false,
-      "reason": "",
-      "utcTime": "2026-11-28T12:00:00.000Z"
+      "score": "1 - 2",
+      "finished": true,
+      "started": true,
+      "reason": "FT",
+      "utcTime": "2026-11-28T12:00:00Z"
     }
   ],
   "hasMatches": true,
-  "updated_at": "2026-11-28T03:42:06.468696+00:00"
+  "updated_at": "2026-11-29T02:47:32.852492+00:00"
 };
 if (typeof window !== 'undefined') window.PLAYOFF_LIVE_DATA_2026 = PLAYOFF_LIVE_DATA_2026;
 
